@@ -1,6 +1,4 @@
-==========================================
-          RAILWAY TICKET BOOKING SYSTEM
-==========================================
+RAILWAY TICKET BOOKING SYSTEM
 
 PROJECT OVERVIEW:
 -----------------
@@ -73,15 +71,5 @@ FUTURE ENHANCEMENTS:
 - Generate unique PNR numbers for tickets
 - Create an admin login system
 
-------------------------------------------
-AUTHOR DETAILS:
-------------------------------------------
-Project Name  : Railway Ticket Booking System
-Created By    : Pallavi Y S
-Language Used : C
-Location      : D Drive (Windows)
-Date          : November 2025
 
-------------------------------------------
-END OF FILE
 ------------------------------------------
